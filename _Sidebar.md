@@ -1,6 +1,6 @@
 # Overview
 
-Home
+[Home](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki)
 
 # Master Server
 ## AWS
