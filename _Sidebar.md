@@ -1,4 +1,5 @@
 # [Overview](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki)
+* [Credit](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/Credit)
 
 ## [AWS EC2](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/AWS-EC2)
 * [EC2 Configuration ](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/EC2-Configuration )
