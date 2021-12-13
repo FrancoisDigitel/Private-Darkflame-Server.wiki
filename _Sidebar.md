@@ -2,13 +2,27 @@
 
 [Home](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki)
 
-# Master Server
 ## AWS
 * EC2 Configuration
 * EC2 Installation
+* Required Dependencies
+
 # RDS
 * RDS Configuration
-* RDS Data Base Instalation
+* RDS DataBase Installation
+
+# Master Server (MS)
+* MS Installation
+* MS Configuration
+* MS With Domain
+
+# Account Manager (AM)
+* AM Installation
+* AM Configuration
+* AM with Domain
+
+# Client Configuration
+*Good Client Seeds
 
 ***
 
