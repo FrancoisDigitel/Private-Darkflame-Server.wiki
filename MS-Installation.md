@@ -10,12 +10,17 @@ Move to Home folder of user `Ubuntu`
 `git clone --recursive https://github.com/FrancoisDigitel/Private-Darkflame-Server`
 
 ### Create the build directory, preserving it if it already exists
+
 `mkdir -p build`
+
 `cd build`
 
 ### Run CMake to generate make files
+
 `cmake ..`
 
 ### Run make to build the project. 
+
 _To build utilizing multiple cores, append `-j` and the amount of cores to utilize, for example `make -j8`_
+
 `make`
