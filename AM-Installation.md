@@ -1,10 +1,20 @@
-_NOTE: I recommend running this on a different server if possible so that user sign up and character retrieval is always available regardless of server status._
+_NOTE: I recommend running this on a different server if possible so that user sign-up and character retrieval is always available regardless of server status. (Server, database and acount manager are all separate intances)_
+
+Move to `cd /home/ubuntu`
+
+# Downloade the Repository from Github
+
+`git cone https://github.com/FrancoisDigitel/Private-Darkflame-Account-Manager`
 
 # Installing Requirements
 
-`sudo apt install bcrypt==3.2.0 cffi==1.14.6 click==8.0.1 colorama==0.4.4 dominate==2.6.0 Flask==2.0.1 Flask-Bootstrap==3.3.7.1 Flask-Login==0.5.0 Flask-SQLAlchemy==2.5.1 greenlet==1.1.0 itsdangerous==2.0.1 Jinja2==3.0.1 MarkupSafe==2.0.1 pycparser==2.20 PyMySQL==1.0.2 six==1.16.0 SQLAlchemy==1.4.22 visitor==0.1.3 Werkzeug==2.0.1`
+Change File permissions 
 
-Downloade the Repository from Github
+`chmod +x requirements.txt`
+
+Run requirements.txt
+
+`./requirements.txt`
 
 Create `credentials.py` with the following inside.
 ```py
