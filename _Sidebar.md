@@ -2,12 +2,12 @@
 
 [Home](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki)
 
-## AWS
+## AWS EC2
 * EC2 Configuration
 * EC2 Installation
 * Required Dependencies
 
-# RDS
+# AWS RDS
 * RDS Configuration
 * RDS DataBase Installation
 
