@@ -6,21 +6,21 @@
 * [Required Dependencies](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/Required-Dependencies)
 
 # [AWS RDS](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/AWS-RDS)
-* [RDS Configuration] (https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/RDS-Configuration)
-* [RDS DataBase Installation] (https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/RDS-DataBase-Installation)
+* [RDS Configuration](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/RDS-Configuration)
+* [RDS DataBase Installation](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/RDS-DataBase-Installation)
 
-# [Master Server (MS)] (https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/Master-Server)
-* [MS Installation] (https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/MS-Installation)
-* [MS Configuration] (https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/MS-Configuration)
-* [MS With Domain] (https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/MS-With-Domain)
+# [Master Server (MS)](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/Master-Server)
+* [MS Installation](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/MS-Installation)
+* [MS Configuration](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/MS-Configuration)
+* [MS With Domain](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/MS-With-Domain)
 
-# [Account Manager (AM)] (https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/Account-Manager)
-* [AM Installation] (https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/AM-Installation)
-* [AM Configuration] (https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/AM-Configuration)
-* [AM with Domain] (https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/AM-with-Domain)
+# [Account Manager (AM)](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/Account-Manager)
+* [AM Installation](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/AM-Installation)
+* [AM Configuration](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/AM-Configuration)
+* [AM with Domain](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/AM-with-Domain)
 
-# [Client Configuration] (https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/Client-Configuration)
-* [Good Client Seeds] (https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/Good-Client-Seeds)
+# [Client Configuration](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/Client-Configuration)
+* [Good Client Seeds](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/Good-Client-Seeds)
 
 ***
 
