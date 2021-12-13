@@ -37,8 +37,6 @@ Inside of `worldconfig.ini` add the following
 
 Here is a list of all the needed files and folders.
 
-**Verify**
-
 Your build directory should now look like this:
 * AuthServer
 * ChatServer
