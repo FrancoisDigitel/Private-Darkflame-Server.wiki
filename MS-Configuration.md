@@ -14,9 +14,20 @@
 * Move and rename `cdclient.sqlite` into `build/res/CDServer.sqlite`
 * Run each SQL file in the order in which they appear [here](https://github.com/FrancoisDigitel/Private-Darkflame-Server/tree/main/migrations/cdserver) on the SQLite database
 
-**Configuration**
 
-After the server has been built there should be four `ini` files in the build director: `authconfig.ini`, `chatconfig.ini`, `masterconfig.ini`, and `worldconfig.ini`. Go through them and fill in the database credentials and configure other settings if necessary.
+
+# Server Configuration
+
+
+After the server has been built there should be four `ini` files in the `build` director Go through them and fill in the database credentials and configure other settings if necessary.
+
+`authconfig.ini`
+
+`chatconfig.ini`
+
+`masterconfig.ini`
+
+`worldconfig.ini`
 
 
 
