@@ -1,7 +1,7 @@
 ### Build the Server
 
 Building the server requires the Files stored on Github.
-Move to Home folder of user `Ubuntu`
+Move to Home folder of user _**Ubuntu**_
 
 `cd /home/ubuntu`
 
