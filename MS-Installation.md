@@ -16,5 +16,6 @@ Move to Home folder of user `Ubuntu`
 ### Run CMake to generate make files
 `cmake ..`
 
-### Run make to build the project. To build utilizing multiple cores, append `-j` and the amount of cores to utilize, for example `make -j8`
+### Run make to build the project. 
+_To build utilizing multiple cores, append `-j` and the amount of cores to utilize, for example `make -j8`_
 `make`
