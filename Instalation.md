@@ -1,1 +1,0 @@
-Installation on a ubuntu EC2 instance
