@@ -21,20 +21,17 @@
 
 After the server has been built there should be four `ini` files in the `build` director Go through them and fill in the database credentials and configure other settings if necessary.
 
-`authconfig.ini`
+Inside of `authconfig.ini` add the following 
+* 
 
-`chatconfig.ini`
+Inside of `chatconfig.ini` add the following 
+* 
 
-`masterconfig.ini`
+Inside of `masterconfig.ini` add the following 
+* 
 
-`worldconfig.ini`
-
-
-
-
-
-
-
+Inside of `worldconfig.ini` add the following 
+* 
 
 # Data integrity check
 
