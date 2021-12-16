@@ -14,8 +14,8 @@ move to `cd Private-Darkflame-Account-Manager`
 
 Change File permissions 
 
-`chmod +x requirements.txt`
+`chmod +x install-req.sh`
 
 Run requirements.txt
 
-`./requirements.txt`
+`sudo ./install-req.sh`
