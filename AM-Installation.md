@@ -10,6 +10,8 @@ Move to `cd /home/ubuntu`
 
 ## Installing Requirements
 
+move to `cd Private-Darkflame-Account-Manager`
+
 Change File permissions 
 
 `chmod +x requirements.txt`
