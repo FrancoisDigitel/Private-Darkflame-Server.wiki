@@ -22,6 +22,7 @@
 
 # [Client Configuration](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/Client-Configuration)
 * [Good Client Seeds](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/Good-Client-Seeds)
+* [Client Modifications](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/Client-Modifications)
 
 # [Server Administration](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/server-administration)
 * [Server Commands](https://github.com/FrancoisDigitel/Private-Darkflame-Server/wiki/Server-Commands)
