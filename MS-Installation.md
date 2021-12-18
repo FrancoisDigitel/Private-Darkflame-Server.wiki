@@ -21,6 +21,6 @@ Move to Home folder of user _**Ubuntu**_
 
 ### Run make to build the project. 
 
-_Do not use make -jx to build on AWS servers (I'm currently only getting errors)_
+_Do not use `make -jx` to build on AWS servers (I'm currently only getting errors)_
 
 `make`
