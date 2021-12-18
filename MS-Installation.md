@@ -21,6 +21,6 @@ Move to Home folder of user _**Ubuntu**_
 
 ### Run make to build the project. 
 
-_To build utilizing multiple cores, append `-j` and the amount of cores to utilize, for example `make -j8`_
+_Do not use make -jx to build on AWS servers (I'm currently only getting errors)_
 
 `make`
